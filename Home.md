@@ -14,3 +14,5 @@ Our tech stack/technology used:
 - react-router-dom
 
 This build in particular was done by following CleverProgrammer's [Let's Build a TINDER Clone with REACT JS](https://www.youtube.com/watch?v=DQfeB_FKKkc) Youtube video.
+
+Programmer, C. (2020, July 27). let's build a tinder clone with react JS for Beginners. YouTube. Retrieved November 23, 2022, from https://youtu.be/DQfeB_FKKkc 
