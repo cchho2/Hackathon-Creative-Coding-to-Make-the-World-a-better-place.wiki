@@ -11,5 +11,6 @@ Our tech stack/technology used:
 - Visual Studio Code - Sharing
 - Material UI
 - React tinder-cards
+- react-router-dom
 
 This build in particular was done by following CleverProgrammer's [Let's Build a TINDER Clone with REACT JS](https://www.youtube.com/watch?v=DQfeB_FKKkc) Youtube video.
