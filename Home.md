@@ -12,3 +12,4 @@ Our tech stack/technology used:
 - Material UI
 - React tinder-cards
 
+This build in particular was done by following CleverProgrammer's [Let's Build a TINDER Clone with REACT JS](https://www.youtube.com/watch?v=DQfeB_FKKkc) Youtube video.
