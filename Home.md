@@ -46,3 +46,4 @@ This build in particular was done by following CleverProgrammer's [Let's Build a
 
 ## Source/Work Cited
 Programmer, C. (2020, July 27). let's build a tinder clone with react JS for Beginners. YouTube. Retrieved November 23, 2022, from https://youtu.be/DQfeB_FKKkc 
+United Nations. (n.d.). Goal 2: Zero Hunger - United Nations Sustainable Development. United Nations. Retrieved November 27, 2022, from https://www.un.org/sustainabledevelopment/hunger/ 
