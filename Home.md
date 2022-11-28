@@ -1,10 +1,10 @@
 # Welcome to the Food Swipe wiki page!
 
 ## What’s the goal here?
-To end hunger, achieve
+**To end hunger, achieve
 food security and improved
 nutrition and promote
-sustainable agriculture.
+sustainable agriculture.**
 
 ## Why?
 Extreme hunger and malnutrition remains a barrier
